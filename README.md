@@ -2,7 +2,7 @@
 
 A workspace for experimenting with Claude Code.
 
-## Geting started
+## Getting started
 
 1. Install [Claude Code](https://claude.ai/code)
 2. Open this folder in your terminal
@@ -10,7 +10,7 @@ A workspace for experimenting with Claude Code.
 
 ## Features
 
-- AI-powered coding assitant
+- AI-powered coding assistant
 - Works with any language or framework
 - Runs locally in your terminal
 
